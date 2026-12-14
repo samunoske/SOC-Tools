@@ -484,6 +484,14 @@
           "url": "https://epieos.com/",
           "description": "Free email and phone OSINT lookup service.",
           "tags": ["email", "osint"]
+        },
+        {
+          "name": "UserSearch",
+          "url": "https://usersearch.com/",
+          "description": "Research usernames, email addresses and phone numbers across public sources and integrated premium data in one platform.",
+          "note": "Some username searches need no account; full access requires an account and premium data is paid. Corroborate account matches independently.",
+          "access": "free-tier",
+          "tags": ["username", "email", "phone", "osint"]
         }
       ]
     },
